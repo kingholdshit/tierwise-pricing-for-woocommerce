@@ -1,0 +1,24 @@
+.tiered-pricing-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.tiered-pricing-table th,
+.tiered-pricing-table td {
+    width: 50%;
+    padding: 8px 12px;
+    text-align: center;
+    border: 1px solid #ddd;
+
+}
+
+.tiered-pricing-table th {
+    width: 50%;
+    font-weight: bold;
+}
+
+.tiered-pricing-table tr.active-tier {
+    background-color: #014CA5 !important;
+    font-weight: bold;
+    color: #F9F8C1;
+}
